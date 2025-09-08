@@ -6,7 +6,7 @@ const contact =()=>{
     return(
         <View>
             <Text>contact info</Text>
-            <Link href="/contact/details">Go to Details</Link>
+           
         </View>
     );
 }

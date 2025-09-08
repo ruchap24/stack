@@ -8,7 +8,6 @@ const Index = () => {
     <Link href="/about">Go to about</Link>
     <Link href={"/info"}>Go to info</Link>
     <Link href="/contact">Go to contact</Link>
-    <Link href="/contact/details">Go to details</Link>
     </View>
   );
 }
